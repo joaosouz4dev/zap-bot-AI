@@ -65,7 +65,7 @@ async function executeQueries(projectId, sessionId, queries, languageCode) {
 // PARAMETROS USADO PELO bot
 
 // INICIANDO CREATE DO bot
-bot.create({sessionName: 'sessionName'}).then((client) => start(client));
+bot.create({session: 'sessionName'}).then((client) => start(client));
 // FUNCAO START DO CLIENTE DO bot
 function start(client) {
     // FUNCAO QUE CAPTURA AS MENSAGEM CHEGADAS DO WPP USANDO O bot
